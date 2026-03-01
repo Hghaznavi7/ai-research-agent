@@ -24,10 +24,10 @@ if uploaded:
 
     st.sidebar.success(f"Saved {len(uploaded)} file(s) into {DOCS_DIR}/")
 
-    # ✅ show what's actually in docs/
+    # show what's actually in docs/
     st.sidebar.write("Files in docs/:", [p.name for p in Path(DOCS_DIR).iterdir()])
 
-    # ✅ auto-rebuild immediately so the agent can see new uploads
+    # auto-rebuild immediately so the agent can see new uploads
     with st.sidebar.spinner("Rebuilding embeddings/index..."):
         rebuild_index()
     st.sidebar.success("Index rebuilt ✅")
