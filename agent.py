@@ -197,7 +197,7 @@ def run_agent(user_text: str) -> str:
                     tool_call_id=tool_call_id
                 ))
 
-        # ✅ GUARDRAIL: if retrieval was used but nothing found, do NOT guess
+        # GUARDRAIL: if retrieval was used but nothing found, do NOT guess
         if retrieval_used and retrieval_had_no_results:
             return (
                 "I couldn’t find anything relevant in your docs folder for that question.\n\n"
@@ -210,7 +210,7 @@ def run_agent(user_text: str) -> str:
         # Otherwise, let the LLM answer normally
         final = llm.invoke(messages).content
 
-        # ✅ Always append sources if retrieval was used and we have sources
+        # Always append sources if retrieval was used and we have sources
         if retrieval_used and used_sources:
             # Remove any existing "Sources:" line to avoid duplicates
             lines = [ln for ln in final.splitlines() if not ln.strip().lower().startswith("sources:")]
@@ -228,7 +228,7 @@ def run_agent_with_debug(user_text: str):
     LAST_DEBUG["retrieval_hits"] = []
     LAST_DEBUG["tools_used"] = []
 
-    # ✅ HARD RULE: If user asks to summarize/uploaded/document/resume, retrieve first
+    # HARD RULE: If user asks to summarize/uploaded/document/resume, retrieve first
     trigger_words = ["summarize", "summary", "uploaded", "document", "pdf", "resume", "cv"]
     must_retrieve = any(w in user_text.lower() for w in trigger_words)
 
