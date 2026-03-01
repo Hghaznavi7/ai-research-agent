@@ -1,0 +1,8 @@
+AI internship preparation topics:
+- Large Language Models (LLMs)
+- Prompt engineering
+- Retrieval-Augmented Generation (RAG)
+- Tool calling and agents
+- Text extraction techniques
+
+Common tasks include building prototypes, proof-of-concepts (POCs), and document question-answering systems.

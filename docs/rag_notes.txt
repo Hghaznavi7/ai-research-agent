@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation (RAG) is a technique that improves LLM answers by retrieving relevant external information before generating a response.
+
+RAG pipeline:
+1. User asks a question.
+2. System converts question into embeddings.
+3. Vector database finds similar document chunks.
+4. Retrieved context is added to the prompt.
+5. LLM generates grounded answer.
+
+Benefits:
+- Reduces hallucinations
+- Uses up-to-date knowledge
+- Improves factual accuracy

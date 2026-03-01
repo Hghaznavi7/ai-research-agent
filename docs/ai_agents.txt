@@ -1,0 +1,9 @@
+AI agents are systems where a language model can take actions using tools.
+
+Core components of an AI agent:
+- LLM (reasoning brain)
+- Tools (APIs, search, calculators)
+- Memory (conversation or long-term storage)
+- Planning loop (think, act, observe)
+
+Agents differ from chatbots because they can decide which actions to take.
